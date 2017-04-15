@@ -30,9 +30,11 @@ Welcome to the SDD2016-2 wiki!
 4. Then run `php artisan config:clear`
 5. Then run `php artisan serve`
 6. For more information https://laravel.com/docs/4.2/quick
+7. Try `http://localhost:8000/user/1`
 
 # About MVC Laravel
 1. Controllers file will be in folder `app/Http/`
 2. Model files will be in folder `app/models/`
 3. View files will be in folder `resources/views/`
 4. Database configuration file will be in `config/database.php`
+5. Routes file will be in `routes/web.php/`
