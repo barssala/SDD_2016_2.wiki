@@ -5,7 +5,7 @@ Welcome to the SDD2016-2 wiki!
 2. Open command line for Window, Terminal for OSX
 3. Navigate to your project folder using `cd`
 4. Run command `git init`
-5. Run command `git clone -b develop https://github.com/barssala/SDD2016-2.git`
+5. Run command `git clone -b develop https://github.com/barssala/SDD_2016_2.git`
 
 ## To migrate database
 1. Navigate to folder flyway-4.1.2/conf
