@@ -24,4 +24,5 @@ Welcome to the SDD2016-2 wiki!
 
 
 ## To install Laravel
-https://laravel.com/docs/4.2/quick
+1. Try this https://laravel.com/docs/4.2/quick
+2. For the error require ... autoload.php, try `composer install`
