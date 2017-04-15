@@ -22,3 +22,6 @@ Welcome to the SDD2016-2 wiki!
 8. If you do 7 successfully, run command `./flyway clean migrate`
 9. Wait until it says Successfully, then check the database in your phpmyadmin
 
+
+## To install Laravel
+https://laravel.com/docs/4.2/quick
