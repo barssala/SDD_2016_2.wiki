@@ -1,0 +1,24 @@
+Welcome to the SDD2016-2 wiki!
+
+## To Init this repository
+1. Install git from https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
+2. Open command line for Window, Terminal for OSX
+3. Navigate to your project folder using `cd`
+4. Run command `git init`
+5. Run command `git clone -b develop https://github.com/barssala/SDD2016-2.git`
+
+## To migrate database
+1. Navigate to folder flyway-4.1.2/conf
+2. Open file flyway.conf by editor such as notepad++, sublime etc.
+3. Change flyway.url, flyway.user, flyway.password to be your environment configuration
+* flyway.url=jdbc:mysql://YOUR_HOST:YOUR_PORT/YOUR_DB (ex. flyway.url=jdbc:mysql://localhost:3310/sdd2016_2)
+4. Open command line and navigate to project
+5. Run command `cd flyway-4.1.2`
+6. Test database connection by run command `./flyway info`
+7. If the connection is success, you will see something like this
+
+![](http://i.imgur.com/hl6o2.png)
+
+8. If you do 7 successfully, run command `./flyway clean migrate`
+9. Wait until it says Successfully, then check the database in your phpmyadmin
+
