@@ -30,7 +30,7 @@ Welcome to the SDD2016-2 wiki!
 4. Then run `php artisan config:clear`
 5. Then run `php artisan serve`
 6. For more information https://laravel.com/docs/4.2/quick
-7. Rename file `.env.example` to be `.env`
+7. Rename file `.env.example` to be `.env`, also change the configuration in that file
 8. Try `http://localhost:8000/user/1`
 
 # About MVC Laravel
