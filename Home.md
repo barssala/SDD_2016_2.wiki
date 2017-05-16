@@ -31,7 +31,7 @@ Welcome to the SDD2016-2 wiki!
 5. Then run `php artisan config:clear`
 6. Then run `php artisan serve`
 7. For more information https://laravel.com/docs/4.2/quick
-8. Try `http://localhost:8000/user/1`
+8. Try `http://localhost:8000`
 
 # About MVC Laravel
 1. Controllers file will be in folder `app/Http/`
